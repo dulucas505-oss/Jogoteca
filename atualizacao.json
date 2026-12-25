@@ -1,14 +1,12 @@
 {
-  "versionCode": 18,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/dulucas505-oss/Jogoteca/releases/download/v1.8.0/Jogoteca-v1.8.apk.1",
-  "sha256": "da8297170d791169c7fa727f40e31eea9c35995114f6d6ba52d0cf080d13909c",
+  "versionCode": 19,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/dulucas505-oss/Jogoteca/releases/download/v1.8.1/Jogoteca-v1.8.1.apk",
+  "sha256": "c165e84dfb744ab8434d7b0ab204a2569626306785d91cb9b034982e375df65b",
   "publicadoEm": "2026-12-25",
   "novidades": [
+    "Grand Theft Auto VI no catálogo, completo com capa e ficha",
     "Feed de amigos na tela inicial: reviews, notas e zerados recentes",
-    "Recorte redondo da foto de perfil, com arrastar e zoom",
-    "Amigo em tempo real, cifrado e sem e-mail",
-    "Ficha do jogo com estúdio, elenco e sinopse",
-    "Feedback dentro do aplicativo"
+    "Recorte redondo da foto de perfil, com arrastar e zoom"
   ]
 }
