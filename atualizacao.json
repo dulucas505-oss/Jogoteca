@@ -1,0 +1,14 @@
+{
+  "versionCode": 18,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/dulucas505-oss/Jogoteca/releases/download/v1.8.0/Jogoteca-v1.8.apk.1",
+  "sha256": "da8297170d791169c7fa727f40e31eea9c35995114f6d6ba52d0cf080d13909c",
+  "publicadoEm": "2026-12-25",
+  "novidades": [
+    "Feed de amigos na tela inicial: reviews, notas e zerados recentes",
+    "Recorte redondo da foto de perfil, com arrastar e zoom",
+    "Amigo em tempo real, cifrado e sem e-mail",
+    "Ficha do jogo com estúdio, elenco e sinopse",
+    "Feedback dentro do aplicativo"
+  ]
+}
